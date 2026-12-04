@@ -2,13 +2,24 @@
 
 > **Read-only archive of released versions of blomstra/gdpr.** Not for installation: use [Packagist](https://packagist.org/packages/blomstra/gdpr) or the [upstream repository](https://github.com/flarum/gdpr).
 
-**0** versions archived · Latest: [`v2.1.0-beta.3`](https://github.com/flarchive/flarum-gdpr/tree/archive/v2.1.0-beta.3) · License: `MIT` · Flarum: `^2.1.0-beta.3`
+**46** versions archived · Latest: [`v2.1.0-beta.3`](https://github.com/flarchive/flarum-gdpr/tree/archive/v2.1.0-beta.3) (stable: [`v1.8.1`](https://github.com/flarchive/flarum-gdpr/tree/archive/v1.8.1)) · License: `MIT` · Flarum: `^2.1.0-beta.3`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `0.1.0-beta.1` | 2022-11-04 | `^1.0.0` | [Browse](https://github.com/flarchive/flarum-gdpr/tree/archive/v0.1.0-beta.1) |
+| `0.1.0-beta.10` | 2023-10-13 | `^1.8.0` | [Browse](https://github.com/flarchive/flarum-gdpr/tree/archive/v0.1.0-beta.10) |
+| `0.1.0-beta.11` | 2023-10-14 | `^1.8.0` | [Browse](https://github.com/flarchive/flarum-gdpr/tree/archive/v0.1.0-beta.11) |
+| `0.1.0-beta.12` | 2023-10-14 | `^1.8.0` | [Browse](https://github.com/flarchive/flarum-gdpr/tree/archive/v0.1.0-beta.12) |
+| `0.1.0-beta.13` | 2023-10-16 | `^1.8.0` | [Browse](https://github.com/flarchive/flarum-gdpr/tree/archive/v0.1.0-beta.13) |
+| `0.1.0-beta.14` | 2023-10-17 | `^1.8.0` | [Browse](https://github.com/flarchive/flarum-gdpr/tree/archive/v0.1.0-beta.14) |
+| `0.1.0-beta.15` | 2023-10-18 | `^1.8.0` | [Browse](https://github.com/flarchive/flarum-gdpr/tree/archive/v0.1.0-beta.15) |
+| `0.1.0-beta.16` | 2023-10-23 | `^1.8.3` | [Browse](https://github.com/flarchive/flarum-gdpr/tree/archive/v0.1.0-beta.16) |
+| `0.1.0-beta.17` | 2023-10-25 | `^1.8.3` | [Browse](https://github.com/flarchive/flarum-gdpr/tree/archive/v0.1.0-beta.17) |
+| `0.1.0-beta.18` | 2023-10-30 | `^1.8.3` | [Browse](https://github.com/flarchive/flarum-gdpr/tree/archive/v0.1.0-beta.18) |
+
+[View all 46 versions](https://github.com/flarchive/flarum-gdpr/tags)
 
 Catalog entry: [packages/flarum-gdpr.json](https://github.com/flarchive/archive-index/blob/main/packages/flarum-gdpr.json)
 
