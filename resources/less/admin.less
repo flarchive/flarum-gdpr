@@ -1,0 +1,72 @@
+.GdprPage {
+    .GdprTable-wrapper {
+      width: 100%;
+      overflow-x: auto;
+    }
+
+    .GdprTable {
+      .Table();
+      width: 100%;
+      background: none;
+
+      thead th {
+        text-align: start;
+        padding: 10px 15px;
+        white-space: nowrap;
+        background-color: var(--control-bg);
+      }
+
+      tbody th {
+        text-align: start;
+        font-weight: normal;
+      }
+
+      td, tbody th {
+        vertical-align: top;
+        border-bottom: none;
+        color: var(--text-color);
+      }
+
+      .helpText {
+        color: var(--muted-color);
+      }
+
+      tbody tr:nth-child(even) {
+        background-color: var(--body-bg-darken-2);
+      }
+
+      tbody tr:hover {
+        background-color: var(--body-bg-darken-3);
+      }
+
+      .ExtensionIcon--gdpr {
+        --size: 40px;
+      }
+    }
+
+    .GdprTable:not(.GdprTable--userColumns) {
+      min-width: 720px;
+    }
+
+    .GdprTable--userColumns code {
+      white-space: nowrap;
+    }
+
+    .GdprPiiBadge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      color: @primary-color;
+      font-weight: 600;
+    }
+  }
+
+
+[data-theme^=light] {
+  --body-bg-darken-3: darken(@body-bg-light, 3%);
+  --body-bg-darken-2: darken(@body-bg-light, 2%);
+}
+[data-theme^=dark] {
+  --body-bg-darken-3: darken(@body-bg-dark, 3%);
+  --body-bg-darken-2: darken(@body-bg-dark, 2%);
+}
